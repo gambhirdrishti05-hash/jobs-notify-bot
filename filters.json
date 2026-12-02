@@ -19,7 +19,8 @@
       "market research",
       "insight",
       "data scien",
-      "reporting"
+      "reporting",
+      "credit analyst"
     ],
     "_exclude": "Titles matching any of these are dropped even if they matched above. Use this to cut role families you don't want.",
     "exclude": [
