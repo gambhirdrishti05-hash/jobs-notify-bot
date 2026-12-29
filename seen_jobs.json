@@ -24,12 +24,6 @@
       "location": "New York, NY, United States",
       "country_code": "US"
     },
-    "210819326": {
-      "title": "U.S. Private Bank \u2013 Program Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819326",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
     "210782862": {
       "title": "Asset Management Portfolio Management Program Analyst (Equities)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782862",
@@ -46,12 +40,6 @@
       "title": "Solution Analyst III",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800663",
       "location": "Austin, TX, United States",
-      "country_code": "US"
-    },
-    "210810778": {
-      "title": "Facilities & Product Support Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810778",
-      "location": "New York, NY, United States",
       "country_code": "US"
     },
     "210817031": {
@@ -318,12 +306,6 @@
       "location": "New York, NY, United States",
       "country_code": "US"
     },
-    "210812327": {
-      "title": "US Private Bank - Program Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812327",
-      "location": "Tampa, FL, United States",
-      "country_code": "US"
-    },
     "210804703": {
       "title": "Finance & Business Management - Analyst",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804703",
@@ -396,12 +378,6 @@
       "location": "Wilmington, DE, United States",
       "country_code": "US"
     },
-    "210802935": {
-      "title": "U.S. Private Bank \u2013 Program Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802935",
-      "location": "Seattle, WA, United States",
-      "country_code": "US"
-    },
     "210802154": {
       "title": "IPB - AWM Program Analyst - LATAM South",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802154",
@@ -412,12 +388,6 @@
       "title": "Trade Attribution & Support Analyst",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210791908",
       "location": "OH, United States",
-      "country_code": "US"
-    },
-    "210802176": {
-      "title": "U.S. Private Bank \u2013 Program Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802176",
-      "location": "Phoenix, AZ, United States",
       "country_code": "US"
     },
     "210784213": {
@@ -612,6 +582,12 @@
       "location": "Nashville, TN, United States",
       "country_code": "US"
     },
+    "210764545": {
+      "title": "External Reporting Controller, Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210764545",
+      "location": "Newark, DE, United States",
+      "country_code": "US"
+    },
     "210819558": {
       "title": "Cybersecurity AI/ML Lead - Data Scientist",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819558",
@@ -720,12 +696,6 @@
       "location": "Chicago, IL, United States",
       "country_code": "US"
     },
-    "210764545": {
-      "title": "External Reporting Controller, Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210764545",
-      "location": "Newark, DE, United States",
-      "country_code": "US"
-    },
     "210798479": {
       "title": "External Regulatory Reporting- Associate",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798479",
@@ -782,6 +752,12 @@
   "Flowserve": {},
   "SEL": {},
   "Amazon": {
+    "10638630": {
+      "title": "Investment Analyst, Strategy & Markets",
+      "url": "https://www.amazon.jobs/en/jobs/10638630/investment-analyst-strategy-markets",
+      "location": "New York, New York, USA",
+      "country_code": "USA"
+    },
     "10634699": {
       "title": "Financial Analyst, AWS EC2 Core Finance",
       "url": "https://www.amazon.jobs/en/jobs/10634699/financial-analyst-aws-ec2-core-finance",
@@ -2722,9 +2698,21 @@
     }
   },
   "Deloitte": {
-    "370740": {
-      "title": "Data Analyst",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Analyst/370740"
+    "379064": {
+      "title": "Technical Project/Program Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Technical-Project-Program-Analyst/379064"
+    },
+    "379336": {
+      "title": "Strategy, Growth, and Transformation Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Strategy-Growth-and-Transformation-Analyst/379336"
+    },
+    "379350": {
+      "title": "Project Analyst, All-Source Intelligence Investigations",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Analyst-All-Source-Intelligence-Investigations/379350"
+    },
+    "373247": {
+      "title": "Child Support Business Analyst -  Human Service Transformation",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Child-Support-Business-Analyst-Human-Service-Transformation/373247"
     },
     "379354": {
       "title": "Project Analyst, Open Source Intelligence Investigations",
@@ -2734,57 +2722,41 @@
       "title": "Cyber Data Privacy Analyst",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Data-Privacy-Analyst/379183"
     },
-    "376984": {
-      "title": "SAP Basis (Analyst)",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/SAP-Basis-Analyst/376984"
+    "377272": {
+      "title": "Child Care Business Analyst -  Human Service Transformation",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Child-Care-Business-Analyst-Human-Service-Transformation/377272"
     },
     "377880": {
       "title": "Cyber PKI/Post Quantum Cryptography Analyst",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-PKI-Post-Quantum-Cryptography-Analyst/377880"
     },
-    "377176": {
-      "title": "Nuclear Sustainment Program Analyst (Junior)",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Nuclear-Sustainment-Program-Analyst-Junior/377176"
+    "373274": {
+      "title": "Integrated Eligibility  Business Analyst -  Human Service Transformation",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Integrated-Eligibility-Business-Analyst-Human-Service-Transformation/373274"
     },
-    "379350": {
-      "title": "Project Analyst, All-Source Intelligence Investigations",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Analyst-All-Source-Intelligence-Investigations/379350"
-    },
-    "379269": {
-      "title": "Data Management Engineer II/Jr. Functional Requirement & Testing Analyst",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Management-Engineer-II-Jr-Functional-Requirement-Testing-Analyst/379269"
-    },
-    "379336": {
-      "title": "Strategy, Growth, and Transformation Analyst",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Strategy-Growth-and-Transformation-Analyst/379336"
+    "376771": {
+      "title": "SAP Developer (Analyst)",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/SAP-Developer-Analyst/376771"
     },
     "367526": {
       "title": "Project Analyst, Sanctions Forensics and Investigations",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Analyst-Sanctions-Forensics-and-Investigations/367526"
     },
-    "377218": {
-      "title": "Palantir Developer/Data Analyst",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Palantir-Developer-Data-Analyst/377218"
+    "375547": {
+      "title": "O&M Support Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/O-M-Support-Analyst/375547"
     },
-    "374764": {
-      "title": "Oracle Analytics Cloud (OAC) Reporting Analyst",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Oracle-Analytics-Cloud-OAC-Reporting-Analyst/374764"
+    "376984": {
+      "title": "SAP Basis (Analyst)",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/SAP-Basis-Analyst/376984"
     },
-    "373247": {
-      "title": "Child Support Business Analyst -  Human Service Transformation",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Child-Support-Business-Analyst-Human-Service-Transformation/373247"
+    "377176": {
+      "title": "Nuclear Sustainment Program Analyst (Junior)",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Nuclear-Sustainment-Program-Analyst-Junior/377176"
     },
-    "375271": {
-      "title": "HST Enterprise System Integration Business Analyst",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/HST-Enterprise-System-Integration-Business-Analyst/375271"
-    },
-    "374191": {
-      "title": "Project Consultant - Public Health Analyst",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Consultant-Public-Health-Analyst/374191"
-    },
-    "377301": {
-      "title": "Budget Analyst-Defense Travel System - Secret clearance",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Budget-Analyst-Defense-Travel-System-Secret-clearance/377301"
+    "377020": {
+      "title": "SAP BI Analytics Developer (Analyst)",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/SAP-BI-Analytics-Developer-Analyst/377020"
     },
     "376365": {
       "title": "SCRM Risk Assessment & Case Management Strategy, Growth, and Transformation, Analyst",
@@ -2814,37 +2786,41 @@
       "title": "Project - Healthcare Claims Data Analytics and Insights Engineer III",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Healthcare-Claims-Data-Analytics-and-Insights-Engineer-III/373414"
     },
+    "368834": {
+      "title": "Healthcare Supply Chain & Data Analytics, Strategy, Growth and Transformation, Consultant",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Healthcare-Supply-Chain-Data-Analytics-Strategy-Growth-and-Transformation-Consultant/368834"
+    },
+    "374614": {
+      "title": "GCP Cloud Analytics Engineer",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/GCP-Cloud-Analytics-Engineer/374614"
+    },
     "366147": {
       "title": "Associate, Analytics and Insights",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Associate-Analytics-and-Insights/366147"
-    },
-    "372814": {
-      "title": "SAP AI Transformation - Consultant \u2013 SAP Data & Analytics",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/SAP-AI-Transformation-Consultant-SAP-Data-Analytics/372814"
     },
     "378273": {
       "title": "Delivery Consultant, AI and Analytics Solutions",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-AI-and-Analytics-Solutions/378273"
     },
-    "359080": {
-      "title": "TEMPORARY TALENT WORKFORCE: Specialist Lead, Analytics & Insights",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/TEMPORARY-TALENT-WORKFORCE-Specialist-Lead-Analytics-Insights/359080"
+    "372814": {
+      "title": "SAP AI Transformation - Consultant \u2013 SAP Data & Analytics",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/SAP-AI-Transformation-Consultant-SAP-Data-Analytics/372814"
     },
-    "379323": {
-      "title": "Cyber Security Data Analytics Consultant",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Security-Data-Analytics-Consultant/379323"
+    "378112": {
+      "title": "Analytics and Insights QA Engineer III",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Analytics-and-Insights-QA-Engineer-III/378112"
     },
-    "368834": {
-      "title": "Healthcare Supply Chain & Data Analytics, Strategy, Growth and Transformation, Consultant",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Healthcare-Supply-Chain-Data-Analytics-Strategy-Growth-and-Transformation-Consultant/368834"
+    "376283": {
+      "title": "Data Analytics and Insights Engineer III",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Analytics-and-Insights-Engineer-III/376283"
     },
-    "377414": {
-      "title": "Analytics and Insights Engineer II, Data and Business Analyst",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Analytics-and-Insights-Engineer-II-Data-and-Business-Analyst/377414"
+    "366074": {
+      "title": "Fraud, Waste, and Abuse Analytics and Insights Engineer III",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Fraud-Waste-and-Abuse-Analytics-and-Insights-Engineer-III/366074"
     },
-    "374614": {
-      "title": "GCP Cloud Analytics Engineer",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/GCP-Cloud-Analytics-Engineer/374614"
+    "370877": {
+      "title": "Qualtrics Analytics and Insights Engineer III (CX / XM)",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Qualtrics-Analytics-and-Insights-Engineer-III-CX-XM/370877"
     },
     "364646": {
       "title": "OneStream Junior Developer Analytics and Insights Engineer II Consultant",
@@ -2862,18 +2838,6 @@
       "title": "Talent Data Analytics Lead - TS/SCI w/ Poly - Washington, D.C.",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Talent-Data-Analytics-Lead-TS-SCI-w-Poly-Washington-D-C/355117"
     },
-    "361849": {
-      "title": "Power Platform Developer - Analytics and Insights Engineer III - TS clearance",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Power-Platform-Developer-Analytics-and-Insights-Engineer-III-TS-clearance/361849"
-    },
-    "377850": {
-      "title": "Project - Illicit Finance Intelligence Analytics and Insights Lead II",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Illicit-Finance-Intelligence-Analytics-and-Insights-Lead-II/377850"
-    },
-    "378876": {
-      "title": "Project - Federal Healthcare Analytics and Insights Engineer II",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Federal-Healthcare-Analytics-and-Insights-Engineer-II/378876"
-    },
     "366969": {
       "title": "Lead Agent & Analytics Software Engineer II",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-Agent-Analytics-Software-Engineer-II/366969"
@@ -2882,9 +2846,33 @@
       "title": "Lead AI Governance Analytics and Insights Engineer II",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-AI-Governance-Analytics-and-Insights-Engineer-II/366970"
     },
-    "370462": {
-      "title": "Data Scientist",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Scientist/370462"
+    "373953": {
+      "title": "AI and Data Science Engineer III - Marketing Measurement",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-and-Data-Science-Engineer-III-Marketing-Measurement/373953"
+    },
+    "374191": {
+      "title": "Project Consultant - Public Health Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Consultant-Public-Health-Analyst/374191"
+    },
+    "378961": {
+      "title": "Accounting & Finance Data, Reporting, and Automation Engineer - State, Local, and Higher Education",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Accounting-Finance-Data-Reporting-and-Automation-Engineer-State-Local-and-Higher-Education/378961"
+    },
+    "370740": {
+      "title": "Data Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Analyst/370740"
+    },
+    "379269": {
+      "title": "Data Management Engineer II/Jr. Functional Requirement & Testing Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Management-Engineer-II-Jr-Functional-Requirement-Testing-Analyst/379269"
+    },
+    "374557": {
+      "title": "Accounting & Finance Data, Reporting, and Automation Engineer - State, Local, and Higher Education",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Accounting-Finance-Data-Reporting-and-Automation-Engineer-State-Local-and-Higher-Education/374557"
+    },
+    "375271": {
+      "title": "HST Enterprise System Integration Business Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/HST-Enterprise-System-Integration-Business-Analyst/375271"
     },
     "378702": {
       "title": "Data Scientist",
@@ -2894,25 +2882,29 @@
       "title": "Finance Data, Reporting, and Automation Engineering Consultant",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Finance-Data-Reporting-and-Automation-Engineering-Consultant/376159"
     },
-    "379177": {
-      "title": "AI Engineer / Data Scientist II - Security Clearance Required",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-Engineer-Data-Scientist-II-Security-Clearance-Required/379177"
-    },
     "371629": {
       "title": "Converge Signals, FSI - Data Scientist_Products & Platforms",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Converge-Signals-FSI-Data-Scientist-Products-Platforms/371629"
     },
-    "377525": {
-      "title": "Cyber Vulnerability Analyst (Onsite, TS Clearance)",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Vulnerability-Analyst-Onsite-TS-Clearance/377525"
+    "377948": {
+      "title": "Lead AI and Data Science Engineer II - Security Clearance Required",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-AI-and-Data-Science-Engineer-II-Security-Clearance-Required/377948"
+    },
+    "376122": {
+      "title": "AI/ML Data Scientist | Secret Clearance",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-ML-Data-Scientist-Secret-Clearance/376122"
+    },
+    "370187": {
+      "title": "AI and Data Science Engineer II (TS/SCI Poly)",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-and-Data-Science-Engineer-II-TS-SCI-Poly/370187"
+    },
+    "377850": {
+      "title": "Project - Illicit Finance Intelligence Analytics and Insights Lead II",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Illicit-Finance-Intelligence-Analytics-and-Insights-Lead-II/377850"
     },
     "372148": {
       "title": "Finance Data, Reporting, and Automation Engineering Consultant",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Finance-Data-Reporting-and-Automation-Engineering-Consultant/372148"
-    },
-    "374557": {
-      "title": "Accounting & Finance Data, Reporting, and Automation Engineer - State, Local, and Higher Education",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Accounting-Finance-Data-Reporting-and-Automation-Engineer-State-Local-and-Higher-Education/374557"
     },
     "350764": {
       "title": "Data Scientist Engineer \u2013 SFL Scientific",
@@ -2922,6 +2914,10 @@
       "title": "Lead Data Science Engineer II, Strategic Analytics",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-Data-Science-Engineer-II-Strategic-Analytics/373451"
     },
+    "374764": {
+      "title": "Oracle Analytics Cloud (OAC) Reporting Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Oracle-Analytics-Cloud-OAC-Reporting-Analyst/374764"
+    },
     "354600": {
       "title": "AI and Data Science Engineer (TS/SCI Poly)",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-and-Data-Science-Engineer-TS-SCI-Poly/354600"
@@ -2930,85 +2926,61 @@
       "title": "AI Engineer / Data Scientist II - Security Clearance Required",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-Engineer-Data-Scientist-II-Security-Clearance-Required/372166"
     },
-    "370187": {
-      "title": "AI and Data Science Engineer II (TS/SCI Poly)",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-and-Data-Science-Engineer-II-TS-SCI-Poly/370187"
-    },
-    "377948": {
-      "title": "Lead AI and Data Science Engineer II - Security Clearance Required",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-AI-and-Data-Science-Engineer-II-Security-Clearance-Required/377948"
-    },
-    "376004": {
-      "title": "AI Cyber Strategy and Testing Analyst (On-site Washington, DC)",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-Cyber-Strategy-and-Testing-Analyst-On-site-Washington-DC/376004"
+    "373679": {
+      "title": "Data Scientist Consultant with Active Secret Clearance",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Scientist-Consultant-with-Active-Secret-Clearance/373679"
     },
     "362275": {
       "title": "Palantir Engineer - Analytics and Insights Engineer III",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Palantir-Engineer-Analytics-and-Insights-Engineer-III/362275"
     },
-    "373953": {
-      "title": "AI and Data Science Engineer III - Marketing Measurement",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-and-Data-Science-Engineer-III-Marketing-Measurement/373953"
+    "378046": {
+      "title": "Analytics and Insights Data Engineer III",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Analytics-and-Insights-Data-Engineer-III/378046"
+    },
+    "377414": {
+      "title": "Analytics and Insights Engineer II, Data and Business Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Analytics-and-Insights-Engineer-II-Data-and-Business-Analyst/377414"
+    },
+    "375328": {
+      "title": "Data Scientist Project Analytics and Insights Engineer III - TS/SCI with Poly",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Scientist-Project-Analytics-and-Insights-Engineer-III-TS-SCI-with-Poly/375328"
+    },
+    "361849": {
+      "title": "Power Platform Developer - Analytics and Insights Engineer III - TS clearance",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Power-Platform-Developer-Analytics-and-Insights-Engineer-III-TS-clearance/361849"
+    },
+    "359080": {
+      "title": "TEMPORARY TALENT WORKFORCE: Specialist Lead, Analytics & Insights",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/TEMPORARY-TALENT-WORKFORCE-Specialist-Lead-Analytics-Insights/359080"
     },
     "374182": {
       "title": "Project - Program Analytics & Insights Evaluator II",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Program-Analytics-Insights-Evaluator-II/374182"
     },
-    "378046": {
-      "title": "Analytics and Insights Data Engineer III",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Analytics-and-Insights-Data-Engineer-III/378046"
+    "373297": {
+      "title": "Child Welfare Business Analyst -  Human Service Transformation",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Child-Welfare-Business-Analyst-Human-Service-Transformation/373297"
     },
-    "376283": {
-      "title": "Data Analytics and Insights Engineer III",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Analytics-and-Insights-Engineer-III/376283"
-    },
-    "378112": {
-      "title": "Analytics and Insights QA Engineer III",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Analytics-and-Insights-QA-Engineer-III/378112"
-    },
-    "366074": {
-      "title": "Fraud, Waste, and Abuse Analytics and Insights Engineer III",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Fraud-Waste-and-Abuse-Analytics-and-Insights-Engineer-III/366074"
-    },
-    "370877": {
-      "title": "Qualtrics Analytics and Insights Engineer III (CX / XM)",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Qualtrics-Analytics-and-Insights-Engineer-III-CX-XM/370877"
-    },
-    "373679": {
-      "title": "Data Scientist Consultant with Active Secret Clearance",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Scientist-Consultant-with-Active-Secret-Clearance/373679"
-    },
-    "375010": {
+    "373814": {
       "title": "Delivery Consultant, AI and Analytics Solutions",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-AI-and-Analytics-Solutions/375010"
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-AI-and-Analytics-Solutions/373814"
     },
-    "350157": {
-      "title": "Palantir AI and Data Science Engineer",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Palantir-AI-and-Data-Science-Engineer/350157"
+    "375013": {
+      "title": "Delivery Consultant, AI and Analytics Solutions",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-AI-and-Analytics-Solutions/375013"
     },
     "376415": {
       "title": "Palantir AI and Data Science Engineer",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Palantir-AI-and-Data-Science-Engineer/376415"
     },
-    "376122": {
-      "title": "AI/ML Data Scientist | Secret Clearance",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-ML-Data-Scientist-Secret-Clearance/376122"
+    "350157": {
+      "title": "Palantir AI and Data Science Engineer",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Palantir-AI-and-Data-Science-Engineer/350157"
     },
-    "353786": {
-      "title": "Data Scientist - National Federal Tax Services",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Data-Scientist-National-Federal-Tax-Services/353786"
-    },
-    "378961": {
-      "title": "Accounting & Finance Data, Reporting, and Automation Engineer - State, Local, and Higher Education",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Accounting-Finance-Data-Reporting-and-Automation-Engineer-State-Local-and-Higher-Education/378961"
-    },
-    "379064": {
-      "title": "Technical Project/Program Analyst",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Technical-Project-Program-Analyst/379064"
-    },
-    "373297": {
-      "title": "Child Welfare Business Analyst -  Human Service Transformation",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Child-Welfare-Business-Analyst-Human-Service-Transformation/373297"
+    "377218": {
+      "title": "Palantir Developer/Data Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Palantir-Developer-Data-Analyst/377218"
     },
     "372552": {
       "title": "Business Analyst -  Human Service Transformation",
@@ -4927,17 +4899,17 @@
     "https://careers.moodys.com/en/job/new-york/analytics-and-modeling-analyst/49841/104900516880": {
       "title": "Analytics & Modeling Analyst",
       "url": "https://careers.moodys.com/en/job/new-york/analytics-and-modeling-analyst/49841/104900516880"
-    },
-    "https://careers.moodys.com/en/job/gurugram/controls-analyst/49841/100111123120": {
-      "title": "Controls Analyst",
-      "url": "https://careers.moodys.com/en/job/gurugram/controls-analyst/49841/100111123120"
     }
   },
   "UKG": {},
   "PGE": {
-    "https://jobs.pge.com/job/oakland/expert-compensation-analyst/29673/103757962384": {
-      "title": "Expert Compensation Analyst",
-      "url": "https://jobs.pge.com/job/oakland/expert-compensation-analyst/29673/103757962384"
+    "https://jobs.pge.com/job/oakland/sap-hcm-and-successfactors-programmer-analyst-expert/29673/98527481376": {
+      "title": "SAP HCM and SuccessFactors Programmer Analyst, Expert",
+      "url": "https://jobs.pge.com/job/oakland/sap-hcm-and-successfactors-programmer-analyst-expert/29673/98527481376"
+    },
+    "https://jobs.pge.com/job/san-ramon/expert-business-process-analyst/29673/104786547584": {
+      "title": "Expert Business Process Analyst",
+      "url": "https://jobs.pge.com/job/san-ramon/expert-business-process-analyst/29673/104786547584"
     }
   },
   "Raunch": {},
@@ -5402,33 +5374,21 @@
       "title": "Data Business Analyst \u2013 Quality Management (m/f/d)",
       "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530621"
     },
-    "527357": {
-      "title": "Financial Analyst Operations Mobility Customer Services",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527357"
+    "528468": {
+      "title": "Data and Business Analyst \u6578\u64da\u5546\u696d\u5206\u6790\u5e2b",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528468"
     },
-    "529889": {
-      "title": "Financial Analyst",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529889"
-    },
-    "526018": {
-      "title": "Inventory Analyst",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526018"
-    },
-    "531856": {
-      "title": "Business Operations Analyst",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531856"
-    },
-    "532270": {
-      "title": "Data analyst Trainee (m/f/d)",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532270"
+    "533624": {
+      "title": "Finance Analyst",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533624"
     },
     "530766": {
       "title": "Data & CRM Analyst",
       "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530766"
     },
-    "532162": {
-      "title": "Business Analyst - Marcom, Sales and Delivery Services",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532162"
+    "533102": {
+      "title": "Zone FP&A / Data & AI Analyst",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533102"
     },
     "516542": {
       "title": "Cyber Defense Center Analyst (m/f/d)",
@@ -5437,10 +5397,6 @@
     "531016": {
       "title": "Commercial Controlling & Product Costing Analyst - manufacturing / automotive sector - Electrical / Electronics",
       "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531016"
-    },
-    "533175": {
-      "title": "Sales Finance Analyst",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533175"
     },
     "513445": {
       "title": "Technical Marketing Engineer - Data Analytics & AI",
@@ -5458,9 +5414,21 @@
       "title": "Intern \u2013 Commercial & Data Analytics",
       "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/534145"
     },
-    "534003": {
-      "title": "Strategic Business Analyst, Smart Infrastructure Electrification & Automation in ASEAN",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/534003"
+    "531411": {
+      "title": "Data Analyst",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531411"
+    },
+    "526018": {
+      "title": "Inventory Analyst",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526018"
+    },
+    "526824": {
+      "title": "IT Business Analyst \u2013 Salesforce & Digital User Experience (m/f/d)",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526824"
+    },
+    "531856": {
+      "title": "Business Operations Analyst",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531856"
     },
     "525003": {
       "title": "Stage en Business Intelligence et Analyse (BI/BA) h/f",
@@ -5470,21 +5438,21 @@
       "title": "Business Analyst - Financial Services (m/f/d)",
       "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/517628"
     },
-    "529959": {
-      "title": "Sales Operations & Quality Systems Analyst",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529959"
+    "527357": {
+      "title": "Financial Analyst Operations Mobility Customer Services",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527357"
     },
-    "523750": {
-      "title": "Financial Analyst",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523750"
+    "524981": {
+      "title": "Customer Success Adoption Analyst",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524981"
     },
-    "531411": {
-      "title": "Data Analyst",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531411"
+    "530083": {
+      "title": "Business Operations Analyst with German language - (m/f/d)",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530083"
     },
-    "526824": {
-      "title": "IT Business Analyst \u2013 Salesforce & Digital User Experience (m/f/d)",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526824"
+    "532254": {
+      "title": "Data Scientist",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532254"
     }
   },
   "Cummins": {},
